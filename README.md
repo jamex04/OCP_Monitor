@@ -1,20 +1,18 @@
-\# OCP\_Monitor - Office Network \& Power Uptime Monitor
+Monitor - Office Network \& Power Uptime Monitor
+
+Turned an unused old PC into a 24/7 office network monitoring system.
 
 
 
-Turned an unused old PC into a 24/7 office network monitoring system at \*\*zero cost\*\*.
+Live Dashboard:(office network only)
 
 
 
-\*\*Live Dashboard:\*\* http://10.250.90.8:5000 (office network only)
-
-
-
-\### What it does
+What it does
 
 \- Pings every 30 seconds
 
-\- Auto-detects if downtime is \*\*Power outage\*\* vs \*\*MainOne ISP\*\* failure
+\- Auto-detects if downtime is Power outage vs MainOne ISP failure
 
 \- Logs everything with timestamp for SLA proof
 
@@ -24,7 +22,7 @@ Turned an unused old PC into a 24/7 office network monitoring system at \*\*zero
 
 
 
-\### Why we built it
+\Why we built it
 
 MainOne outages were causing downtime but we had no proof. Now we have timestamped logs to:
 
@@ -36,7 +34,7 @@ MainOne outages were causing downtime but we had no proof. Now we have timestamp
 
 
 
-\### Tech Stack
+\Tech Stack
 
 \- Python + Flask (dashboard)
 
@@ -48,7 +46,7 @@ MainOne outages were causing downtime but we had no proof. Now we have timestamp
 
 
 
-\### How to run
+\How to run
 
 ```bash
 
